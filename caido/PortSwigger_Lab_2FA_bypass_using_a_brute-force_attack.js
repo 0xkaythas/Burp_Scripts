@@ -6,7 +6,8 @@
  * 1. Create a new Active Workflow: [Active Start] -> [JavaScript] -> [Active End].
  * 2. Paste this code into the [JavaScript] node and save.
  * 3. Right-click any captured request to the lab host -> Run workflow -> select this workflow.
- * 4. Check the Workflow Logs for the valid 2FA code and session cookie.
+ * 4. Check the Workflow Logs or filter Search/History using HTTPQL:
+ *    req.path.eq:"/login2" and resp.code.eq:302
  */
 
 

@@ -7,6 +7,7 @@ Custom scripts, workflows, and automation extensions for **Burp Suite** and **Ca
 | Category | Script | Lab / Description |
 | :--- | :--- | :--- |
 | **Caido** | [`PortSwigger_Lab_2FA_bypass_using_a_brute-force_attack.js`](./caido/PortSwigger_Lab_2FA_bypass_using_a_brute-force_attack.js) | PortSwigger Web Security Academy - 2FA bypass using a brute-force attack |
+| **Python** | [`PortSwigger_Lab_Brute-forcing_a_stay-logged-in_cookie.py`](./python/PortSwigger_Lab_Brute-forcing_a_stay-logged-in_cookie.py) | PortSwigger Web Security Academy - Brute-forcing a stay-logged-in cookie |
 
 ## 🚀 Usage
 

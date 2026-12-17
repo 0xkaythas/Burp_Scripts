@@ -32,7 +32,7 @@ export async function run({ request }, sdk) {
     return match ? match[1] : null;
   }
 
-  // Iterate codes from 6300 to 9999 with timeout protection
+  // Iterate codes from 0 to 9999 with timeout protection
   for (let i = 0; i <= 9999; i++) {
     try {
       const code = i.toString().padStart(4, "0");

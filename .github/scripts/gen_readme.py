@@ -28,12 +28,18 @@ def extract_description(filepath):
     try:
         with open(filepath, "r", encoding="utf-8", errors="ignore") as f:
             head = f.read(1000)
+
         for key in ["Lab:", "Description:", "Target:"]:
             match = re.search(rf"{key}\s*(.+)", head)
+
             if match:
-                return match.group(1).strip().rstrip("*/").strip()
+                desc = match.group(1).strip()
+                desc = desc.split("-->", 1)[0].strip()
+                return desc.rstrip("*/").strip()
+
     except Exception:
         pass
+
     return "Custom security script / workflow"
 
 rows = []
